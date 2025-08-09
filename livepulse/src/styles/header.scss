@@ -1,0 +1,13 @@
+@import './_variables.scss';
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px min(6vw, 48px);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { background: $accent-gradient; color: white; font-weight: 800; padding: 10px; border-radius: 10px; }
+.title { font-weight: 700; font-size: 18px; }
+.controls .btn { padding: 8px 12px; border-radius: 8px; border: none; cursor: pointer; }
